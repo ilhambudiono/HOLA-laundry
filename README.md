@@ -10,7 +10,7 @@
 # 🧺 HOLA Laundry (Horas Laundry)
 **Sistem Informasi Point of Sales (POS) & Pelacakan Cucian Berbasis Website**
 
-*Tugas Akhir Mata Kuliah Pemrograman Web — D4 Manajemen Informatika UNESA*
+*Tugas Akhir Mata Kuliah Pemrograman Web Semester 3 - D4 Manajemen Informatika UNESA*
 
 ![PHP](https://img.shields.io/badge/PHP-OOP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
